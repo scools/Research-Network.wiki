@@ -1,4 +1,5 @@
 |	Association	|		Link				|		Peer Reviewed Journals		|
+|	:---: 	|		:---: 				|		:---: 		|
 |	American Education Research Association	|	[	LINK	](	http://www.aera.net/	)	|	*	AERA Open, American Educational Research Journal, Educational Evaluation and Policy Analysis, Journal of Educational and Behavioral Statistics etc.	*	|
 |	American Psychological Association	|	[	LINK	](	http://www.apa.org	)	|	*	Developmental Psychology,  Journal of Educational Psychology etc.	*	|
 |	American Psychological Association	|	[	LINK	](	http://www.apa.org/	)	|	*	Developmental Psychology,  Journal of Educational Psychology etc.	*	|
