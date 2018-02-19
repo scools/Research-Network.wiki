@@ -1,4 +1,4 @@
-|	Association	|		Link				|	Peer Reviewed Journals	|
+|	Association	|		Link				|	Peer-Reviewed Journals	|
 |	:---: 	|		:---: 				|	:---: 	|
 |	American Education Research Association	|	[	LINK	](	http://www.aera.net/	)	|	AERA Open, American Educational Research Journal, Educational Evaluation and Policy Analysis, Journal of Educational and Behavioral Statistics etc.	|
 |	American Psychological Association	|	[	LINK	](	http://www.apa.org	)	|	Developmental Psychology,  Journal of Educational Psychology etc.	|
@@ -21,4 +21,4 @@
 |	Society for the Study of Peace, Conflict, and Violence	|	[	LINK	](	http://www.peacepsych.org/	)	|	Peace and Conflict: The Journal of Peace Psychology	|
 |	Society for the Teaching of Psychology	|	[	LINK	](	http://www.teachpsych.org/	)	|	Teaching of Psychology	|
 |	Society of Experimental Social Psychology	|	[	LINK	](	http://www.sesp.org/	)	|	Journal of Experimental Social Psychology	|
-|	Washington Educational Research Association	|	[	LINK	](	http://www.wera-web.org/	)	|	WERA Educational Journal	|
+|	Washington Educational Research Association 	|	[	LINK	](	http://www.wera-web.org/	)	|	WERA Educational Journal	|
