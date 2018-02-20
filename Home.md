@@ -1,1 +1,1 @@
-Welcome to the Research-Network wiki!
+Explore "Wiki" pages to the right or projects to track meeting discussions | [home](https://scools.github.io/Research-Network/)
