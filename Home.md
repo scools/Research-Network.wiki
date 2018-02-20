@@ -1,1 +1,4 @@
-Explore "Wiki" pages to the right or projects to track meeting discussions | [home](https://scools.github.io/Research-Network/)
+#Explore "Wiki" pages
+Back to [projects](https://github.com/scools/Research-Network/projects) to track meeting discussions
+Back [home](https://scools.github.io/Research-Network/)
+
