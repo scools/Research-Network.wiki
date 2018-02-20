@@ -1,4 +1,4 @@
-Explore and contribute to Wiki pages
+# Seattle Area Child Development Research Network
 
 Go back to [projects](https://github.com/scools/Research-Network/projects/2)
 
