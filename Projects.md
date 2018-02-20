@@ -1,4 +1,4 @@
-Add a new project, details and contact information
+Select the "Edit" button to add a new project, details and contact information
 
 |	Title	  |	Description	   |	Timline	        | Contact    |
 |	:---: 	  |	:---: 	           |	:---: 	        | :---:      |
