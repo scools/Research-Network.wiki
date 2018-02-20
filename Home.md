@@ -1,4 +1,4 @@
-Explore and contribute to "Wiki" pages
+Explore and contribute to Wiki pages
 
 Go back to [projects](https://github.com/scools/Research-Network/projects/2)
 
