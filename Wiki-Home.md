@@ -1,6 +1,6 @@
-Explore tabs in "Wiki" pages
+Explore and contribute to "Wiki" pages
 
-Back to [projects](https://github.com/scools/Research-Network/projects)
+Go back to [projects](https://github.com/scools/Research-Network/projects)
 
-Back to site [page](https://scools.github.io/Research-Network)
+Go back to site [page](https://scools.github.io/Research-Network)
 
