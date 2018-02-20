@@ -1,7 +1,7 @@
 **Local Resources**	
 
-*Schools Out Washington Resources | [LINK ](https://www.schoolsoutwashington.org/pages/quality-training)			
-*Best Starts for Kids | [LINK ](http://kingcounty.gov/depts/community-human-services/initiatives/best-starts-for-kids.aspx )			
+* Schools Out Washington Resources | [LINK ](https://www.schoolsoutwashington.org/pages/quality-training)			
+* Best Starts for Kids | [LINK ](http://kingcounty.gov/depts/community-human-services/initiatives/best-starts-for-kids.aspx )			
 * Road Map Project Reports | [LINK ](http://www.roadmapproject.org/data-center/reports/)			
 * Youth Development Resource Center | [LINK ](https://ydekc.org/resource-center/)			
 * Western WA K-12 Tableau Users Group (TUG)	|	[LINK ](	https://community.tableau.com/groups/western-washington-k-12	)			
