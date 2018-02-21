@@ -1,1 +1,0 @@
-< [Back](https://scools.github.io/Research-Network/)
