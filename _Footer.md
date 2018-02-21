@@ -1,1 +1,1 @@
-Select the "edit" button to add a new conference or email scooley@ccedresults.org
+Select the "Edit" button to add a new item or email scooley@ccedresults.org
