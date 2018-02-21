@@ -1,6 +1,6 @@
 2018-19 national research conferences in education and child development
 
-[Go Back](https://scools.github.io/Research-Network/)
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Noun_project_-_Undo.svg/2000px-Noun_project_-_Undo.svg.png"> [Go Back](https://scools.github.io/Research-Network/)
 
 |	Association	|	Start	|	End	|	Location	|				Conference Page		|
 |	:---: 	|	:---: 	|	:---: 	|	:---: 	|				:---: 		|
