@@ -1,4 +1,4 @@
-<[Go Back](https://scools.github.io/Research-Network/)
+<[ Go Back](https://scools.github.io/Research-Network/)
 
 ### National Associations and Journals
 
