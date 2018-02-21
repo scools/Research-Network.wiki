@@ -16,7 +16,7 @@
 |	International Association for Cross-Cultural Psychology	|	[	LINK	](	http://www.iaccp.org/	)	|	Journal of Cross-Cultural Psychology	|
 |	International Association for Relationship Research	|	[	LINK	](	http://www.iarr.org/	)	|	Personal Relationships, Journal of Social and Personal Relationships etc.	|
 |	International Association of Applied Psychology	|	[	LINK	](	http://www.iaapsy.org/	)	|	Applied Psychology: An International Review and Applied Psychology: Health and Well Being	|
-|	International Psychology: APA Division 52	|	[	LINK	](	http://www.div52.org/	)	|	Journal International Perspectives in Psychology	|
+|	International Psychology: APA Division 52	|	[	LINK	](	http://www.div52.org/	)	|	Journal of International Perspectives in Psychology	|
 |	Society for Community Research and Action	|	[	LINK	](	http://www.scra27.org/	)	|	American Journal of Community Psychology and The Community Psychologist	|
 |	Society for Personality and Social Psychology	|	[	LINK	](	http://www.spsp.org/	)	|	Personality and Social Psychology Bulletin, Personality and Social Psychology Review and Social Psychological and Personality Science	|
 |	Society for the Psychological Study of Ethnic Minority Issues	|	[	LINK	](	http://www.division45.org/	)	|	Cultural Diversity and Ethnic Minority Psychology	|
