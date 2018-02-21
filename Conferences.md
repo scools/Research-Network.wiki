@@ -1,4 +1,4 @@
-<[Go Back](https://scools.github.io/Research-Network/)
+<[ Go Back](https://scools.github.io/Research-Network/)
 
 ### 2018-19 National Research Conferences in Education and Child Development
 
